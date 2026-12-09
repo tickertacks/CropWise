@@ -35,7 +35,7 @@ CropWise/
 The project was developed with **Python 3.13.2**.
 
 ```bash
-git clone https://github.com/<your-username>/CropWise.git
+git clone https://github.com/<tickertacks>/CropWise.git
 cd CropWise
 python -m venv .venv
 # Windows: .venv\Scripts\activate    macOS/Linux: source .venv/bin/activate
