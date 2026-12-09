@@ -102,7 +102,6 @@ The app loads the frozen model from notebook 5 and never refits it. It shows top
 - **Fixed seeds.** All splitters and models use `SEED = 42` (inner splitter `SEED + 1`, CV splitter `SEED + 2`).
 - **One saved split.** The geographic split is created once in notebook 2 and saved by row `id`. Every later notebook reloads it and asserts that no spatial block appears in more than one partition.
 - **Test set used once.** Test rows are not evaluated until notebook 5, after the final configuration has been frozen.
-- **Version sensitivity.** The split, Dummy, and Random Forest results reproduce exactly across environments. XGBoost scores can differ in the third decimal between XGBoost versions (for example, test top-3 0.8758 vs 0.8803), although the same hyperparameters are selected. Pin the versions above to match the reported numbers exactly.
 
 ## Expected results (to check your run)
 
@@ -117,8 +116,8 @@ Selected XGBoost hyperparameters: `n_estimators=350, learning_rate=0.03, max_dep
 
 ## Citation and license
 
-Please cite the dataset and its source products (references in `GCR_METHODOLOGY.md`). Data: CC BY-NC-SA 4.0. Code: <MIT>.
-
+Please cite the dataset and its source products (references in `GCR_METHODOLOGY.md`). Data: CC BY-NC-SA 4.0.
+Code: <MIT>.
 Authors: <Thach, T., Abrar, E.>, <DATA 3461 - 001>, <Fall 2026>.
 
 ## References
