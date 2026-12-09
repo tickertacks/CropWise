@@ -1,0 +1,146 @@
+[
+    {
+        "feature": "N",
+        "unit": "g/kg",
+        "default": 1.577,
+        "typical_min": 0.455,
+        "typical_max": 4.8227300000000035,
+        "observed_min": 0.265,
+        "observed_max": 15.098
+    },
+    {
+        "feature": "P",
+        "unit": "mg/kg",
+        "default": 6.192,
+        "typical_min": 1.202,
+        "typical_max": 49.12852000000007,
+        "observed_min": 0.0,
+        "observed_max": 180.0
+    },
+    {
+        "feature": "exch_bases",
+        "unit": "cmol(c)/kg",
+        "default": 15.6,
+        "typical_min": 2.0,
+        "typical_max": 45.1,
+        "observed_min": 1.0,
+        "observed_max": 143.0
+    },
+    {
+        "feature": "ph",
+        "unit": "pH",
+        "default": 6.5,
+        "typical_min": 4.683,
+        "typical_max": 8.3,
+        "observed_min": 4.05,
+        "observed_max": 8.95
+    },
+    {
+        "feature": "soc",
+        "unit": "g/kg",
+        "default": 17.317,
+        "typical_min": 3.917,
+        "typical_max": 176.6078200000001,
+        "observed_min": 1.017,
+        "observed_max": 322.817
+    },
+    {
+        "feature": "clay",
+        "unit": "%",
+        "default": 31.0,
+        "typical_min": 13.85,
+        "typical_max": 50.25,
+        "observed_min": 4.733,
+        "observed_max": 64.15
+    },
+    {
+        "feature": "sand",
+        "unit": "%",
+        "default": 35.15,
+        "typical_min": 8.75,
+        "typical_max": 73.667,
+        "observed_min": 1.15,
+        "observed_max": 87.133
+    },
+    {
+        "feature": "cec",
+        "unit": "cmol(c)/kg",
+        "default": 19.483,
+        "typical_min": 6.933,
+        "typical_max": 45.867,
+        "observed_min": 3.717,
+        "observed_max": 70.817
+    },
+    {
+        "feature": "temperature",
+        "unit": "C",
+        "default": 22.65,
+        "typical_min": 2.48354,
+        "typical_max": 28.268,
+        "observed_min": -7.377,
+        "observed_max": 30.375
+    },
+    {
+        "feature": "temp_min_month",
+        "unit": "C",
+        "default": 17.093,
+        "typical_min": -16.96303,
+        "typical_max": 26.495460000000005,
+        "observed_min": -27.869,
+        "observed_max": 27.918
+    },
+    {
+        "feature": "temp_max_month",
+        "unit": "C",
+        "default": 26.189,
+        "typical_min": 10.099,
+        "typical_max": 35.518,
+        "observed_min": 0.585,
+        "observed_max": 38.221
+    },
+    {
+        "feature": "humidity",
+        "unit": "%",
+        "default": 67.80250000000001,
+        "typical_min": 40.642,
+        "typical_max": 87.18,
+        "observed_min": 28.368,
+        "observed_max": 97.373
+    },
+    {
+        "feature": "rainfall",
+        "unit": "mm/year",
+        "default": 962.0,
+        "typical_min": 132.0,
+        "typical_max": 3706.0,
+        "observed_min": 3.0,
+        "observed_max": 6142.0
+    },
+    {
+        "feature": "rain_seasonality",
+        "unit": "%",
+        "default": 72.6095,
+        "typical_min": 13.70008,
+        "typical_max": 151.175,
+        "observed_min": 6.203,
+        "observed_max": 179.912
+    },
+    {
+        "feature": "solar_radiation",
+        "unit": "MJ/m^2/day",
+        "default": 16.946,
+        "typical_min": 12.033809999999999,
+        "typical_max": 20.635460000000005,
+        "observed_min": 7.585,
+        "observed_max": 22.882
+    },
+    {
+        "feature": "elevation",
+        "unit": "m",
+        "default": 365.0,
+        "typical_min": 5.0,
+        "typical_max": 3816.570000000029,
+        "observed_min": -121.0,
+        "observed_max": 4884.0
+    }
+]
