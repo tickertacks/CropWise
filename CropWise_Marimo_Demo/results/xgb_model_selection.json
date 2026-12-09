@@ -1,0 +1,46 @@
+{
+    "model_name": "Tuned XGBoost",
+    "selection_metric": "Geographic validation top-3 accuracy",
+    "validation_top3": 0.9132,
+    "training_cv_top3": 0.8373,
+    "search_iterations": 20,
+    "hyperparameters": {
+        "subsample": 0.9,
+        "reg_lambda": 10,
+        "n_estimators": 350,
+        "min_child_weight": 5,
+        "max_depth": 6,
+        "learning_rate": 0.03,
+        "colsample_bytree": 0.9
+    },
+    "features": [
+        "N",
+        "P",
+        "exch_bases",
+        "ph",
+        "soc",
+        "clay",
+        "sand",
+        "cec",
+        "temperature",
+        "temp_min_month",
+        "temp_max_month",
+        "humidity",
+        "rainfall",
+        "rain_seasonality",
+        "solar_radiation",
+        "elevation"
+    ],
+    "crop_labels": [
+        "apple",
+        "banana",
+        "chickpea",
+        "coconut",
+        "coffee",
+        "cotton",
+        "kidneybeans",
+        "lentil",
+        "maize",
+        "rice"
+    ]
+}

@@ -1,0 +1,17 @@
+Feature,Importance
+temp_min_month,0.13203903
+temperature,0.08531109
+humidity,0.08454611
+ph,0.079807065
+temp_max_month,0.07880067
+rainfall,0.07788726
+cec,0.06521825
+elevation,0.05651608
+soc,0.05573591
+P,0.052111343
+rain_seasonality,0.050029248
+solar_radiation,0.04744892
+clay,0.044136662
+exch_bases,0.033718713
+sand,0.032654136
+N,0.024039464
