@@ -1,0 +1,1 @@
+'sync_your_exports.py' copies 'results/cropwise_demo_examples.csv' export from '05_ML_Final_Evaluation.ipynb'
