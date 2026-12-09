@@ -1,6 +1,6 @@
 # CropWise: Machine Learning Crop Recommendation with Geographic Validation
 
-CropWise ranks the three most likely crops (out of 10) for a location's soil, climate, and terrain conditions. Models are trained and evaluated on **geographically separated** regions, so the reported scores estimate performance in places the model has never seen.
+A project for UTArlington DATA 3461. CropWise ranks the three most likely crops (out of 10) for a location's soil, climate, and terrain conditions. Models are trained and evaluated on **geographically separated** regions, so the reported scores estimate performance in places the model has never seen.
 
 **Final model:** tuned XGBoost, evaluated once on 10,372 held-out rows from 100 unseen 5°x5° regions.
 
