@@ -1,5 +1,4 @@
 marimo==0.26.1
-plotly==6.90
 ipython==9.17.1
 joblib==1.6.0
 matplotlib==3.11.2
